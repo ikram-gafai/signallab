@@ -184,6 +184,8 @@
   "evaluation/per_date/xgb_seed_2029/xgboost.csv": "cf0659b21437e1d1cd4c78a6b1b94e5e826c501f7335f2d9d42bf018bffa83d5",
   "evaluation/per_date/xgb_seed_2030/xgboost.csv": "8a48e433706ffa69fc0003a58d0afad10a970b06ce4dbaead64640547bd35cfe",
   "evaluation/signal_metrics.json": "0ec31292070408b13927fb984a3bd67a874aecef044f6457acc197d16fe00e20",
+  "summary/headline.json": "477984d1a9b4e860d73f6b207e8a0cb6ae41c62fa04b096d95676e0eba6a2bc3",
+  "summary/results_tables.md": "90da24c26e55f88ce16242bf30a55d97b39220b4f0624b3eec0b65c1d845478a",
   "test/horizon_5/experiment.json": "967aca972686c5e8c0777fe993a6b7d4aa1d775a6006a8f09151053f894e4b9d",
   "test/horizon_5/importance_low_vol.csv": "f18e5e7f68c47ed1fce333d98d97bfd72a4364517b0fd572978f617046933bd2",
   "test/horizon_5/importance_momentum_12_1.csv": "0686dafc7c0cb462e7acdc7ba59758779a39540ac5bf19b02b72a5845268b75f",
@@ -234,5 +236,5 @@
   "validation/grid.csv": "4cd3d06712cd9f70c247d1565a01419341fc5ff1ce8951a8b36d74b404615c95",
   "validation/selection.json": "ff81d9b95c79af222350472ab61ee8c93a4dcf2d017c22e08397243cfa600920"
  },
- "digest": "5e8d6c684215aaa578e106a9f83a6c33c51ef6019619b1124628f45a53966771"
+ "digest": "d777df929a59a6dce4222a3ee0613ad47ae17448ee1a907b7396434a3ce83687"
 }

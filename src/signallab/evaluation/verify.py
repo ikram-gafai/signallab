@@ -59,6 +59,7 @@ def verify(
 ) -> dict[str, Any]:
     from ..data.process import load_panel
     from ..pipeline import Study, evaluate, load_selection, run_backtests, run_test_stage
+    from ..reporting.tables import write_tables
 
     report: dict[str, Any] = {"manifest": check_manifest(results_dir)}
     with tempfile.TemporaryDirectory() as td:
@@ -67,6 +68,10 @@ def verify(
         shutil.copytree(results_dir / "backtests", tmp / "backtests")
         evaluate(cfg, tmp)
         report["evaluation_recomputed"] = _compare_trees(results_dir, tmp, "evaluation")
+        if (results_dir / "summary").exists():
+            shutil.copytree(results_dir / "validation", tmp / "validation")
+            write_tables(cfg, tmp, tmp / "summary")
+            report["summary_tables_recomputed"] = _compare_trees(results_dir, tmp, "summary")
         dq = results_dir / "data_quality" / "processed_manifest.json"
         panel_ok = False
         if processed_dir is not None and (processed_dir / "manifest.json").exists() and dq.exists():

@@ -50,6 +50,7 @@ def run_pipeline(root: Path, signal: float, seed: int = 7) -> dict:
     assert main([*g, "train", "--stage", "test", "--allow-uncommitted-selection"]) == 0
     assert main([*g, "backtest"]) == 0
     assert main([*g, "evaluate"]) == 0
+    assert main([*g, "report"]) == 0
     return json.loads((root / "results" / "evaluation" / "decision.json").read_text())
 
 
@@ -100,6 +101,14 @@ def test_outputs_are_complete(planted):
         assert (r / p).exists(), p
     s = json.loads((r / "backtests" / "primary" / "summary.json").read_text())
     assert {"equal_weight", "momentum_12_1", "low_vol", "ridge", "xgboost", "spy_buy_hold"} == set(s["strategies"])
+
+
+def test_report_builds_all_figures_and_tables(planted):
+    root, _ = planted
+    figs = sorted(p.name for p in (root / "reports" / "figures").glob("*.svg"))
+    assert len(figs) == 7 and figs[0].startswith("fig1_")
+    md = (root / "results" / "summary" / "results_tables.md").read_text(encoding="utf-8")
+    assert "Pre-registered decision" in md and "simulated backtests" in md
 
 
 def test_verify_results_passes_and_detects_tampering(planted):

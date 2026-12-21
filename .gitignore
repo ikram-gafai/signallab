@@ -24,6 +24,7 @@ results/**/model*.json
 # Local scratch re-runs (README "verify" section)
 rerun_results/
 reports/*_preview.png
+reports/figures/*.png
 
 # OS / editor
 .DS_Store
