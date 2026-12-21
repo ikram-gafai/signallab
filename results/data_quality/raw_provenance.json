@@ -1,0 +1,91 @@
+{
+ "source": "yahoo_finance_via_yfinance",
+ "synthetic": false,
+ "library": "yfinance",
+ "library_version": "1.9.0",
+ "http_session": "curl_cffi impersonate=safari",
+ "request": {
+  "start": "1998-12-01",
+  "end_exclusive": "2026-12-19",
+  "interval": "1d",
+  "auto_adjust": false,
+  "actions": true,
+  "repair": false
+ },
+ "collected_at_utc": "2026-12-21T13:10:13Z",
+ "python": "3.11.3",
+ "price_semantics": "open/high/low/close: split-adjusted, NOT dividend-adjusted; adj_close: split- and dividend-adjusted (Yahoo back-adjustment); dividends: cash per share on ex-date",
+ "licence_note": "Yahoo Finance data, personal/non-commercial use; not redistributed in this repository",
+ "files": {
+  "XLB": {
+   "file": "XLB.csv",
+   "sha256": "930778e8f4f226e5fe489dd0a0e63527168a304bf98aa7d93abfde8574de3747",
+   "rows": 7041,
+   "first_date": "1998-12-22",
+   "last_date": "2026-12-18"
+  },
+  "XLE": {
+   "file": "XLE.csv",
+   "sha256": "3ad39e355e9a56066fcc47085da89b393d85fbcc4df555bd5bce205ac9a6ef37",
+   "rows": 7041,
+   "first_date": "1998-12-22",
+   "last_date": "2026-12-18"
+  },
+  "XLF": {
+   "file": "XLF.csv",
+   "sha256": "f60815a68cf8f29c684f9170ebe30cb4498bd19d15ba63ec48aecfa540f19977",
+   "rows": 7041,
+   "first_date": "1998-12-22",
+   "last_date": "2026-12-18"
+  },
+  "XLI": {
+   "file": "XLI.csv",
+   "sha256": "f405e004be87835334db8b196197197db737cd6716df764ac8f860f7fc29b516",
+   "rows": 7041,
+   "first_date": "1998-12-22",
+   "last_date": "2026-12-18"
+  },
+  "XLK": {
+   "file": "XLK.csv",
+   "sha256": "5c4cdabb1999681cd384bdea1551dfca2ed75dd470d16434a02222b0d8b9338f",
+   "rows": 7041,
+   "first_date": "1998-12-22",
+   "last_date": "2026-12-18"
+  },
+  "XLP": {
+   "file": "XLP.csv",
+   "sha256": "09c9f44fd52e35c397c58ec23ca5a05a2221f3555e2cfc0158eddb354fa60a37",
+   "rows": 7041,
+   "first_date": "1998-12-22",
+   "last_date": "2026-12-18"
+  },
+  "XLU": {
+   "file": "XLU.csv",
+   "sha256": "6203551b573718b3be843e865d909e717eb8773056fb4be4e8b98397e608e0e7",
+   "rows": 7041,
+   "first_date": "1998-12-22",
+   "last_date": "2026-12-18"
+  },
+  "XLV": {
+   "file": "XLV.csv",
+   "sha256": "60a1578c5e6ebed574c78557c76817ed7afe928bb304b134af03f0f73edf3246",
+   "rows": 7041,
+   "first_date": "1998-12-22",
+   "last_date": "2026-12-18"
+  },
+  "XLY": {
+   "file": "XLY.csv",
+   "sha256": "d316b42e5e03c2d0dd31fe9fcc966d5bf3228c68135156a8efe6c871147e7a0f",
+   "rows": 7041,
+   "first_date": "1998-12-22",
+   "last_date": "2026-12-18"
+  },
+  "SPY": {
+   "file": "SPY.csv",
+   "sha256": "cc5707619edc820c429ba682865174d952790157b022f71d4fec1ab8c0c30017",
+   "rows": 7056,
+   "first_date": "1998-12-01",
+   "last_date": "2026-12-18"
+  }
+ }
+}

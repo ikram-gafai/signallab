@@ -1,0 +1,36 @@
+{
+ "synthetic": false,
+ "source": "yahoo_finance_via_yfinance",
+ "raw_sha256": {
+  "XLB": "930778e8f4f226e5fe489dd0a0e63527168a304bf98aa7d93abfde8574de3747",
+  "XLE": "3ad39e355e9a56066fcc47085da89b393d85fbcc4df555bd5bce205ac9a6ef37",
+  "XLF": "f60815a68cf8f29c684f9170ebe30cb4498bd19d15ba63ec48aecfa540f19977",
+  "XLI": "f405e004be87835334db8b196197197db737cd6716df764ac8f860f7fc29b516",
+  "XLK": "5c4cdabb1999681cd384bdea1551dfca2ed75dd470d16434a02222b0d8b9338f",
+  "XLP": "09c9f44fd52e35c397c58ec23ca5a05a2221f3555e2cfc0158eddb354fa60a37",
+  "XLU": "6203551b573718b3be843e865d909e717eb8773056fb4be4e8b98397e608e0e7",
+  "XLV": "60a1578c5e6ebed574c78557c76817ed7afe928bb304b134af03f0f73edf3246",
+  "XLY": "d316b42e5e03c2d0dd31fe9fcc966d5bf3228c68135156a8efe6c871147e7a0f",
+  "SPY": "cc5707619edc820c429ba682865174d952790157b022f71d4fec1ab8c0c30017"
+ },
+ "panel_file": "panel.csv",
+ "panel_sha256": "cc3dc51d74ff9396bf0599a67f7381a373ab40c58b2a7dc54c413cd917476a8d",
+ "rows": 70410,
+ "tickers": [
+  "XLB",
+  "XLE",
+  "XLF",
+  "XLI",
+  "XLK",
+  "XLP",
+  "XLU",
+  "XLV",
+  "XLY",
+  "SPY"
+ ],
+ "first_session": "1998-12-22",
+ "last_session": "2026-12-18",
+ "common_sessions": 7041,
+ "dropped_non_common_sessions": {},
+ "total_return_rule": "TR[t] = TR[t-1] * (P[t] + D[t]) / P[t-1] on split-adjusted open and close"
+}

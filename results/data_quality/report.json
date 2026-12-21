@@ -1,0 +1,264 @@
+{
+ "synthetic": false,
+ "common_sessions": 7041,
+ "first_session": "1998-12-22",
+ "last_session": "2026-12-18",
+ "calendar_gaps_over_4_days": [
+  {
+   "from": "2001-09-10",
+   "to": "2001-09-17",
+   "calendar_days": 7,
+   "known": "September 11 attacks"
+  },
+  {
+   "from": "2006-12-29",
+   "to": "2007-01-03",
+   "calendar_days": 5,
+   "known": "New Year + national day of mourning for President Ford (2007-01-02)"
+  },
+  {
+   "from": "2012-10-26",
+   "to": "2012-10-31",
+   "calendar_days": 5,
+   "known": "Hurricane Sandy"
+  }
+ ],
+ "per_ticker": {
+  "XLB": {
+   "sessions": 7041,
+   "first": "1998-12-22",
+   "last": "2026-12-18",
+   "missing_values": 0,
+   "ohlc_inconsistent_sessions": 0,
+   "ohlc_inconsistent_examples": [],
+   "zero_volume_sessions": 0,
+   "longest_identical_close_run": 3,
+   "extreme_return_sessions": {},
+   "dividend_events": 111,
+   "split_events": {
+    "2025-12-05": 2.0
+   },
+   "tr_vs_adjclose_abs_return_diff": {
+    "median": 1.4933287706409004e-07,
+    "p99": 1.905912827791507e-05,
+    "max": 0.0003760989015784144,
+    "max_date": "2000-12-18",
+    "sessions_over_1bp": 14
+   },
+   "total_return_close_ann_pct": 8.019613329109522,
+   "price_only_close_ann_pct": 5.69695177658498
+  },
+  "XLE": {
+   "sessions": 7041,
+   "first": "1998-12-22",
+   "last": "2026-12-18",
+   "missing_values": 0,
+   "ohlc_inconsistent_sessions": 0,
+   "ohlc_inconsistent_examples": [],
+   "zero_volume_sessions": 0,
+   "longest_identical_close_run": 3,
+   "extreme_return_sessions": {},
+   "dividend_events": 112,
+   "split_events": {
+    "2025-12-05": 2.0
+   },
+   "tr_vs_adjclose_abs_return_diff": {
+    "median": 1.5601160857636742e-07,
+    "p99": 3.208138385310358e-05,
+    "max": 0.0014918709357768511,
+    "max_date": "2020-03-23",
+    "sessions_over_1bp": 25
+   },
+   "total_return_close_ann_pct": 8.823545889431795,
+   "price_only_close_ann_pct": 6.051303515737594
+  },
+  "XLF": {
+   "sessions": 7041,
+   "first": "1998-12-22",
+   "last": "2026-12-18",
+   "missing_values": 0,
+   "ohlc_inconsistent_sessions": 0,
+   "ohlc_inconsistent_examples": [],
+   "zero_volume_sessions": 0,
+   "longest_identical_close_run": 3,
+   "extreme_return_sessions": {},
+   "dividend_events": 111,
+   "split_events": {
+    "2016-09-19": 1.231
+   },
+   "tr_vs_adjclose_abs_return_diff": {
+    "median": 1.516131907242091e-07,
+    "p99": 1.8210530138204626e-05,
+    "max": 0.0012267525691906922,
+    "max_date": "2008-09-19",
+    "sessions_over_1bp": 14
+   },
+   "total_return_close_ann_pct": 5.89241760160939,
+   "price_only_close_ann_pct": 3.884075261051678
+  },
+  "XLI": {
+   "sessions": 7041,
+   "first": "1998-12-22",
+   "last": "2026-12-18",
+   "missing_values": 0,
+   "ohlc_inconsistent_sessions": 0,
+   "ohlc_inconsistent_examples": [],
+   "zero_volume_sessions": 1,
+   "longest_identical_close_run": 3,
+   "extreme_return_sessions": {},
+   "dividend_events": 110,
+   "split_events": {},
+   "tr_vs_adjclose_abs_return_diff": {
+    "median": 1.539658365246055e-07,
+    "p99": 1.7049522661336762e-05,
+    "max": 0.00033748395848742785,
+    "max_date": "2020-03-23",
+    "sessions_over_1bp": 9
+   },
+   "total_return_close_ann_pct": 9.156239518165687,
+   "price_only_close_ann_pct": 7.284082878970288
+  },
+  "XLK": {
+   "sessions": 7041,
+   "first": "1998-12-22",
+   "last": "2026-12-18",
+   "missing_values": 0,
+   "ohlc_inconsistent_sessions": 0,
+   "ohlc_inconsistent_examples": [],
+   "zero_volume_sessions": 0,
+   "longest_identical_close_run": 2,
+   "extreme_return_sessions": {},
+   "dividend_events": 85,
+   "split_events": {
+    "2025-12-05": 2.0
+   },
+   "tr_vs_adjclose_abs_return_diff": {
+    "median": 1.457215086930752e-07,
+    "p99": 5.959877526939783e-06,
+    "max": 0.00013135310409184697,
+    "max_date": "2018-12-21",
+    "sessions_over_1bp": 1
+   },
+   "total_return_close_ann_pct": 9.948491941399284,
+   "price_only_close_ann_pct": 8.781775836518957
+  },
+  "XLP": {
+   "sessions": 7041,
+   "first": "1998-12-22",
+   "last": "2026-12-18",
+   "missing_values": 0,
+   "ohlc_inconsistent_sessions": 0,
+   "ohlc_inconsistent_examples": [],
+   "zero_volume_sessions": 0,
+   "longest_identical_close_run": 3,
+   "extreme_return_sessions": {},
+   "dividend_events": 111,
+   "split_events": {},
+   "tr_vs_adjclose_abs_return_diff": {
+    "median": 1.5671425590557675e-07,
+    "p99": 1.4853957685672865e-05,
+    "max": 0.00019907793078788316,
+    "max_date": "2022-06-21",
+    "sessions_over_1bp": 5
+   },
+   "total_return_close_ann_pct": 6.906083379714634,
+   "price_only_close_ann_pct": 4.437869335397893
+  },
+  "XLU": {
+   "sessions": 7041,
+   "first": "1998-12-22",
+   "last": "2026-12-18",
+   "missing_values": 0,
+   "ohlc_inconsistent_sessions": 0,
+   "ohlc_inconsistent_examples": [],
+   "zero_volume_sessions": 0,
+   "longest_identical_close_run": 2,
+   "extreme_return_sessions": {},
+   "dividend_events": 112,
+   "split_events": {
+    "2025-12-05": 2.0
+   },
+   "tr_vs_adjclose_abs_return_diff": {
+    "median": 1.4942937553996671e-07,
+    "p99": 3.6504732394273234e-05,
+    "max": 0.00050572522949488,
+    "max_date": "2020-03-23",
+    "sessions_over_1bp": 19
+   },
+   "total_return_close_ann_pct": 7.457881451713,
+   "price_only_close_ann_pct": 3.8605205225483052
+  },
+  "XLV": {
+   "sessions": 7041,
+   "first": "1998-12-22",
+   "last": "2026-12-18",
+   "missing_values": 0,
+   "ohlc_inconsistent_sessions": 0,
+   "ohlc_inconsistent_examples": [],
+   "zero_volume_sessions": 0,
+   "longest_identical_close_run": 3,
+   "extreme_return_sessions": {},
+   "dividend_events": 106,
+   "split_events": {},
+   "tr_vs_adjclose_abs_return_diff": {
+    "median": 1.5060242569697735e-07,
+    "p99": 7.617690282186689e-06,
+    "max": 0.0002508375752657832,
+    "max_date": "2020-03-23",
+    "sessions_over_1bp": 2
+   },
+   "total_return_close_ann_pct": 8.851188721325109,
+   "price_only_close_ann_pct": 7.275113139591793
+  },
+  "XLY": {
+   "sessions": 7041,
+   "first": "1998-12-22",
+   "last": "2026-12-18",
+   "missing_values": 0,
+   "ohlc_inconsistent_sessions": 0,
+   "ohlc_inconsistent_examples": [],
+   "zero_volume_sessions": 0,
+   "longest_identical_close_run": 3,
+   "extreme_return_sessions": {},
+   "dividend_events": 111,
+   "split_events": {
+    "2025-12-05": 2.0
+   },
+   "tr_vs_adjclose_abs_return_diff": {
+    "median": 1.4977443585362238e-07,
+    "p99": 1.0414344998828092e-05,
+    "max": 0.00010740819065147011,
+    "max_date": "2009-03-20",
+    "sessions_over_1bp": 3
+   },
+   "total_return_close_ann_pct": 9.493707428707875,
+   "price_only_close_ann_pct": 8.284736714850705
+  },
+  "SPY": {
+   "sessions": 7041,
+   "first": "1998-12-22",
+   "last": "2026-12-18",
+   "missing_values": 0,
+   "ohlc_inconsistent_sessions": 0,
+   "ohlc_inconsistent_examples": [],
+   "zero_volume_sessions": 0,
+   "longest_identical_close_run": 2,
+   "extreme_return_sessions": {},
+   "dividend_events": 113,
+   "split_events": {},
+   "tr_vs_adjclose_abs_return_diff": {
+    "median": 1.5305361777961934e-07,
+    "p99": 1.470917132264654e-05,
+    "max": 0.0002520126186814631,
+    "max_date": "2020-03-20",
+    "sessions_over_1bp": 5
+   },
+   "total_return_close_ann_pct": 8.506881948126455,
+   "price_only_close_ann_pct": 6.641001404357172
+  }
+ },
+ "warnings": [
+  "XLI: 1 zero-volume sessions"
+ ],
+ "blocking_checks": "passed (duplicates, ordering, missing open/close, non-positive prices, negative dividends)"
+}

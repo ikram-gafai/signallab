@@ -1,0 +1,121 @@
+{
+ "features": [
+  {
+   "name": "ret_1d",
+   "kind": "asset",
+   "first_lag": 0,
+   "last_lag": 1,
+   "definition": "log TRc[t]/TRc[t-1]"
+  },
+  {
+   "name": "ret_5d",
+   "kind": "asset",
+   "first_lag": 0,
+   "last_lag": 5,
+   "definition": "log TRc[t]/TRc[t-5]"
+  },
+  {
+   "name": "ret_21d",
+   "kind": "asset",
+   "first_lag": 0,
+   "last_lag": 21,
+   "definition": "log TRc[t]/TRc[t-21]"
+  },
+  {
+   "name": "mom_63",
+   "kind": "asset",
+   "first_lag": 0,
+   "last_lag": 63,
+   "definition": "TRc[t]/TRc[t-63]-1"
+  },
+  {
+   "name": "mom_126",
+   "kind": "asset",
+   "first_lag": 0,
+   "last_lag": 126,
+   "definition": "TRc[t]/TRc[t-126]-1"
+  },
+  {
+   "name": "mom_12_1",
+   "kind": "asset",
+   "first_lag": 21,
+   "last_lag": 252,
+   "definition": "TRc[t-21]/TRc[t-252]-1"
+  },
+  {
+   "name": "vol_21",
+   "kind": "asset",
+   "first_lag": 0,
+   "last_lag": 21,
+   "definition": "std(daily log ret, 21) * sqrt(252)"
+  },
+  {
+   "name": "vol_63",
+   "kind": "asset",
+   "first_lag": 0,
+   "last_lag": 63,
+   "definition": "std(daily log ret, 63) * sqrt(252)"
+  },
+  {
+   "name": "vol_ratio",
+   "kind": "asset",
+   "first_lag": 0,
+   "last_lag": 63,
+   "definition": "vol_21 / vol_63"
+  },
+  {
+   "name": "volume_chg",
+   "kind": "asset",
+   "first_lag": 0,
+   "last_lag": 62,
+   "definition": "log(mean(V,5)/mean(V,63))"
+  },
+  {
+   "name": "ma_dist_50",
+   "kind": "asset",
+   "first_lag": 0,
+   "last_lag": 49,
+   "definition": "TRc[t]/mean(TRc,50)-1"
+  },
+  {
+   "name": "ma_dist_200",
+   "kind": "asset",
+   "first_lag": 0,
+   "last_lag": 199,
+   "definition": "TRc[t]/mean(TRc,200)-1"
+  },
+  {
+   "name": "drawdown_252",
+   "kind": "asset",
+   "first_lag": 0,
+   "last_lag": 251,
+   "definition": "TRc[t]/max(TRc,252)-1"
+  },
+  {
+   "name": "rel_mom_63",
+   "kind": "asset",
+   "first_lag": 0,
+   "last_lag": 63,
+   "definition": "mom_63(asset) - mom_63(SPY)"
+  },
+  {
+   "name": "mkt_vol_21",
+   "kind": "market",
+   "first_lag": 0,
+   "last_lag": 21,
+   "definition": "vol_21 of SPY"
+  },
+  {
+   "name": "mkt_ret_21",
+   "kind": "market",
+   "first_lag": 0,
+   "last_lag": 21,
+   "definition": "ret_21d of SPY"
+  }
+ ],
+ "rows": 63369,
+ "complete_rows": 61101,
+ "first_complete_date": "1999-12-22",
+ "features_raw_sha256": "fb1b091f38cc23e9db1a305b80f5fdc8656a3c25dd0ad7e0dd1a6b625cea842e",
+ "model_inputs_sha256": "90bb78b2817a3983f4f73e8f73f639a2dff372dd43dc5709eec331a53c375c81"
+}
