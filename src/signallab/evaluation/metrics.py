@@ -32,6 +32,7 @@ def per_date_signal(pred: pd.DataFrame, k: int = 3) -> pd.DataFrame:
         out.append(
             {
                 "date": pd.Timestamp(d),
+                "fold": int(g["fold"].iloc[0]) if "fold" in g else pd.Timestamp(d).year,
                 "ic": ic,
                 "top_minus_bottom": float(y[top].mean() - y[bot].mean()) if informative else float("nan"),
                 "top_k_mean_demeaned": float(y[top].mean()) if informative else float("nan"),
@@ -80,7 +81,8 @@ def summarise_signal(per_date: pd.DataFrame, regression: bool) -> dict[str, Any]
 
 
 def ic_by_year(per_date: pd.DataFrame) -> pd.DataFrame:
-    g = per_date.assign(year=per_date["date"].dt.year).groupby("year")["ic"]
+    """Mean IC per execution year (= walk-forward fold), not per signal year."""
+    g = per_date.groupby("fold")["ic"]
     return pd.DataFrame({"mean_ic": g.mean(), "n": g.count()})
 
 

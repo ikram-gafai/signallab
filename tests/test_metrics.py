@@ -96,3 +96,18 @@ def test_active_metrics_against_benchmark(rng):
     p = performance(d, bench)
     assert p["active_mean_ann"] == pytest.approx(0.0001 * 252)
     assert p["tracking_error"] == pytest.approx(0.0, abs=1e-12)
+
+
+def test_ic_by_year_groups_by_execution_fold():
+    from signallab.evaluation.metrics import ic_by_year
+
+    pdates = pd.DataFrame(
+        {
+            "date": pd.to_datetime(["2018-12-31", "2019-01-31", "2019-12-31"]),
+            "fold": [2019, 2019, 2020],
+            "ic": [0.5, 0.1, -0.2],
+        }
+    )
+    out = ic_by_year(pdates)
+    assert out.loc[2019, "mean_ic"] == pytest.approx(0.3) and out.loc[2019, "n"] == 2
+    assert 2018 not in out.index
