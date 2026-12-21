@@ -1,0 +1,15 @@
+# Hyperparameters frozen by the validation stage (protocol section 9).
+# Written by `signallab train --stage validation`. Commit this file BEFORE `train --stage test`.
+research_config_sha256 = "dd9a4cf3344600f047cd0583000d6b3d944b1694c968215902b97cc84f87ba02"
+validation_first_signal = "2009-12-31"
+validation_last_signal = "2018-10-31"
+
+[ridge]
+alpha = 1000.0
+validation_mean_ic = -0.012461059190031166
+
+[xgboost]
+max_depth = 4
+n_estimators = 400
+min_child_weight = 200
+validation_mean_ic = 0.023052959501557634
