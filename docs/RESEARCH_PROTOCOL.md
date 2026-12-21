@@ -181,4 +181,13 @@ All variants are run and all are reported. None is used to select the primary co
 
 ## Amendments
 
-*(none)*
+**A1 — 21 Dec 2026, implementation and reporting notes (none changes the data, models, schedule, costs, metrics used for the decision, or the decision rule).** The protocol text above is unchanged. Each item gives its timing relative to the test-stage run (commit `857a99b`).
+
+1. *Before the test run — data access.* `yfinance` could not connect with its default Chrome TLS profile on the collection machine. The download used its documented `session` argument with the Safari profile (`--yf-impersonate safari`). See `docs/DATA.md`.
+2. *Before the test run — data-quality report.* 2006-12-29 → 2007-01-03 was added to the list of known closures (New Year plus the national day of mourning for President Ford, already covered by section 5). This changes a report label only.
+3. *Before the test run — consistency guard.* The code asserts the validation and test signal windows stated in section 8 (2009-12-31 … 2018-10-31 and 2018-12-31 … 2026-10-30). Both held on the real calendar.
+4. *After the test run — turnover reporting.* Section 11 asks for one-way turnover. The first run reported traded notional Σ|Δw| (buys + sells). Both are now reported: one-way = Σ|Δw|/2. Costs were always charged on Σ|Δw| at 5 bps per unit traded, as section 10 specifies.
+5. *After the test run — IC by year.* IC by year now groups by execution year (the walk-forward fold), not by the calendar year of the signal. The first version created a one-month "2018" group.
+6. *After the test run — number formatting.* Result JSON floats are written at 10 significant digits, so recomputation audits are byte-stable across platforms.
+
+None of items 4–6 can change the primary outcome. The decision inputs (monthly IC series and monthly net period returns) were identical before and after: `verify-results` regenerates them from saved predictions.
