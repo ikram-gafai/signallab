@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Any
 
 from ..config import ResearchConfig
-from ..pipeline import backtest_specs
+from ..pipeline import backtest_specs, write_json
 
 NAMES = {
     "xgboost": "XGBoost",
@@ -153,5 +153,5 @@ def write_tables(cfg: ResearchConfig, results: Path, out: Path) -> Path:
         "last_signal": prim["last_signal"],
         "end": prim["end"],
     }
-    (out / "headline.json").write_text(json.dumps(headline, indent=1) + "\n", encoding="utf-8", newline="\n")
+    write_json(out / "headline.json", headline)
     return path

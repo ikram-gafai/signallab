@@ -43,8 +43,21 @@ class StageLockError(RuntimeError):
     """Raised when the test stage is requested before the validation selection is frozen."""
 
 
+def _round_floats(obj: Any, sig: int = 10) -> Any:
+    """Round floats to ``sig`` significant digits so saved JSON is stable across platforms/CPUs (last-bit noise)."""
+    if isinstance(obj, float | np.floating):
+        f = float(obj)
+        return f if not np.isfinite(f) or f == 0 else float(f"{f:.{sig}g}")
+    if isinstance(obj, dict):
+        return {k: _round_floats(v, sig) for k, v in obj.items()}
+    if isinstance(obj, list | tuple):
+        return [_round_floats(v, sig) for v in obj]
+    return obj
+
+
 def write_json(path: Path, obj: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
+    obj = _round_floats(obj)
     path.write_text(
         json.dumps(obj, indent=1, sort_keys=False, default=_json_default) + "\n", encoding="utf-8", newline="\n"
     )

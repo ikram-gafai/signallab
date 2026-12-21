@@ -5,9 +5,9 @@
  "comparisons": {
   "ridge_vs_momentum_12_1": {
    "ic_difference": {
-    "estimate": 0.045614035087719294,
-    "ci_low": -0.06807456140350876,
-    "ci_high": 0.15771929824561404,
+    "estimate": 0.04561403509,
+    "ci_low": -0.0680745614,
+    "ci_high": 0.1577192982,
     "n": 95,
     "block": 6,
     "replicates": 10000,
@@ -15,9 +15,9 @@
     "share_reps_le_0": 0.2138
    },
    "monthly_net_return_difference": {
-    "estimate": -0.00070949825936301,
-    "ci_low": -0.00627249272220171,
-    "ci_high": 0.004838768060625732,
+    "estimate": -0.0007094982594,
+    "ci_low": -0.006272492722,
+    "ci_high": 0.004838768061,
     "n": 95,
     "block": 6,
     "replicates": 10000,
@@ -28,9 +28,9 @@
   },
   "xgboost_vs_momentum_12_1": {
    "ic_difference": {
-    "estimate": 0.003157894736842094,
-    "ci_low": -0.10035087719298245,
-    "ci_high": 0.10175438596491225,
+    "estimate": 0.003157894737,
+    "ci_low": -0.1003508772,
+    "ci_high": 0.101754386,
     "n": 95,
     "block": 6,
     "replicates": 10000,
@@ -38,9 +38,9 @@
     "share_reps_le_0": 0.4734
    },
    "monthly_net_return_difference": {
-    "estimate": -0.002957860975172179,
-    "ci_low": -0.009241703524611898,
-    "ci_high": 0.003178713852534041,
+    "estimate": -0.002957860975,
+    "ci_low": -0.009241703525,
+    "ci_high": 0.003178713853,
     "n": 95,
     "block": 6,
     "replicates": 10000,
@@ -52,9 +52,9 @@
  },
  "vs_equal_weight_monthly_net": {
   "momentum_12_1": {
-   "estimate": 0.0018399114199036848,
-   "ci_low": -0.001633124941754371,
-   "ci_high": 0.005236241382383392,
+   "estimate": 0.00183991142,
+   "ci_low": -0.001633124942,
+   "ci_high": 0.005236241382,
    "n": 95,
    "block": 6,
    "replicates": 10000,
@@ -62,9 +62,9 @@
    "share_reps_le_0": 0.1489
   },
   "low_vol": {
-   "estimate": -0.004251551522996295,
-   "ci_low": -0.008509200597045595,
-   "ci_high": 0.00023611210602883504,
+   "estimate": -0.004251551523,
+   "ci_low": -0.008509200597,
+   "ci_high": 0.000236112106,
    "n": 95,
    "block": 6,
    "replicates": 10000,
@@ -72,9 +72,9 @@
    "share_reps_le_0": 0.968
   },
   "ridge": {
-   "estimate": 0.001130413160540674,
-   "ci_low": -0.003187770877939742,
-   "ci_high": 0.00565155784952442,
+   "estimate": 0.001130413161,
+   "ci_low": -0.003187770878,
+   "ci_high": 0.00565155785,
    "n": 95,
    "block": 6,
    "replicates": 10000,
@@ -82,9 +82,9 @@
    "share_reps_le_0": 0.3151
   },
   "xgboost": {
-   "estimate": -0.0011179495552684938,
-   "ci_low": -0.005834568554071687,
-   "ci_high": 0.003197963540081575,
+   "estimate": -0.001117949555,
+   "ci_low": -0.005834568554,
+   "ci_high": 0.00319796354,
    "n": 95,
    "block": 6,
    "replicates": 10000,
@@ -96,55 +96,55 @@
   "2019-2022": {
    "equal_weight": {
     "months": 48,
-    "ann_return_net": 0.1518070487150882,
+    "ann_return_net": 0.1518070487,
     "mean_ic": null
    },
    "momentum_12_1": {
     "months": 48,
-    "ann_return_net": 0.2045748472336466,
-    "mean_ic": 0.05000000000000001
+    "ann_return_net": 0.2045748472,
+    "mean_ic": 0.05
    },
    "low_vol": {
     "months": 48,
-    "ann_return_net": 0.14788749819188696,
-    "mean_ic": 0.004513888888888882
+    "ann_return_net": 0.1478874982,
+    "mean_ic": 0.004513888889
    },
    "ridge": {
     "months": 48,
-    "ann_return_net": 0.13784004910762282,
-    "mean_ic": -0.008333333333333333
+    "ann_return_net": 0.1378400491,
+    "mean_ic": -0.008333333333
    },
    "xgboost": {
     "months": 48,
-    "ann_return_net": 0.11379173624252203,
-    "mean_ic": -0.007638888888888903
+    "ann_return_net": 0.1137917362,
+    "mean_ic": -0.007638888889
    }
   },
   "2023-2026": {
    "equal_weight": {
     "months": 47,
-    "ann_return_net": 0.14933207984102093,
+    "ann_return_net": 0.1493320798,
     "mean_ic": null
    },
    "momentum_12_1": {
     "months": 47,
-    "ann_return_net": 0.15070923973090378,
-    "mean_ic": -0.05248226950354609
+    "ann_return_net": 0.1507092397,
+    "mean_ic": -0.0524822695
    },
    "low_vol": {
     "months": 47,
-    "ann_return_net": 0.049980557621015276,
-    "mean_ic": -0.06914893617021277
+    "ann_return_net": 0.04998055762,
+    "mean_ic": -0.06914893617
    },
    "ridge": {
     "months": 47,
-    "ann_return_net": 0.17559868688610059,
-    "mean_ic": 0.09929078014184398
+    "ann_return_net": 0.1755986869,
+    "mean_ic": 0.09929078014
    },
    "xgboost": {
     "months": 47,
-    "ann_return_net": 0.14414816335557679,
-    "mean_ic": 0.012765957446808517
+    "ann_return_net": 0.1441481634,
+    "mean_ic": 0.01276595745
    }
   }
  },
