@@ -1,0 +1,33 @@
+# Environments
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Market data: Yahoo Finance terms do not permit redistribution. Re-created by `signallab prepare-data`;
+# hashes and provenance are committed under results/data_quality/.
+/data/
+
+# Private / non-public material must never enter this repository
+private/
+*CONFIDENTIAL*
+
+# Fitted models are re-creatable from code + seeds
+results/**/*.ubj
+results/**/model*.json
+# Local scratch re-runs (README "verify" section)
+rerun_results/
+reports/*_preview.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
