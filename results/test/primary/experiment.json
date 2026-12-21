@@ -1,0 +1,607 @@
+{
+ "name": "primary",
+ "description": "pre-registered primary analysis",
+ "horizon": 21,
+ "rebalance": "monthly",
+ "window_sessions": null,
+ "seed": null,
+ "models": [
+  "equal_weight",
+  "momentum_12_1",
+  "low_vol",
+  "ridge",
+  "xgboost"
+ ],
+ "n_signals": 95,
+ "first_signal": "2018-12-31",
+ "last_signal": "2026-10-30",
+ "selection": {
+  "ridge": {
+   "alpha": 1000.0,
+   "validation_mean_ic": -0.012461059190031166
+  },
+  "xgboost": {
+   "max_depth": 4,
+   "n_estimators": 400,
+   "min_child_weight": 200,
+   "validation_mean_ic": 0.023052959501557634
+  }
+ },
+ "folds": {
+  "equal_weight": [
+   {
+    "fold": 2019,
+    "cutoff": "2018-12-31",
+    "n_train_rows": 42768,
+    "train_first": "2000-01-03",
+    "train_last": "2018-11-19",
+    "max_train_label_end": "2018-12-21",
+    "n_predict_dates": 12,
+    "params": {}
+   },
+   {
+    "fold": 2020,
+    "cutoff": "2019-12-31",
+    "n_train_rows": 45036,
+    "train_first": "2000-01-03",
+    "train_last": "2019-11-20",
+    "max_train_label_end": "2019-12-23",
+    "n_predict_dates": 12,
+    "params": {}
+   },
+   {
+    "fold": 2021,
+    "cutoff": "2020-12-31",
+    "n_train_rows": 47313,
+    "train_first": "2000-01-03",
+    "train_last": "2020-11-20",
+    "max_train_label_end": "2020-12-23",
+    "n_predict_dates": 12,
+    "params": {}
+   },
+   {
+    "fold": 2022,
+    "cutoff": "2021-12-31",
+    "n_train_rows": 49581,
+    "train_first": "2000-01-03",
+    "train_last": "2021-11-22",
+    "max_train_label_end": "2021-12-23",
+    "n_predict_dates": 12,
+    "params": {}
+   },
+   {
+    "fold": 2023,
+    "cutoff": "2022-12-30",
+    "n_train_rows": 51840,
+    "train_first": "2000-01-03",
+    "train_last": "2022-11-21",
+    "max_train_label_end": "2022-12-22",
+    "n_predict_dates": 12,
+    "params": {}
+   },
+   {
+    "fold": 2024,
+    "cutoff": "2023-12-29",
+    "n_train_rows": 54090,
+    "train_first": "2000-01-03",
+    "train_last": "2023-11-20",
+    "max_train_label_end": "2023-12-21",
+    "n_predict_dates": 12,
+    "params": {}
+   },
+   {
+    "fold": 2025,
+    "cutoff": "2024-12-31",
+    "n_train_rows": 56358,
+    "train_first": "2000-01-03",
+    "train_last": "2024-11-20",
+    "max_train_label_end": "2024-12-23",
+    "n_predict_dates": 12,
+    "params": {}
+   },
+   {
+    "fold": 2026,
+    "cutoff": "2025-12-31",
+    "n_train_rows": 58608,
+    "train_first": "2000-01-03",
+    "train_last": "2025-11-20",
+    "max_train_label_end": "2025-12-23",
+    "n_predict_dates": 11,
+    "params": {}
+   }
+  ],
+  "momentum_12_1": [
+   {
+    "fold": 2019,
+    "cutoff": "2018-12-31",
+    "n_train_rows": 42768,
+    "train_first": "2000-01-03",
+    "train_last": "2018-11-19",
+    "max_train_label_end": "2018-12-21",
+    "n_predict_dates": 12,
+    "params": {
+     "feature": "mom_12_1",
+     "sign": 1.0
+    }
+   },
+   {
+    "fold": 2020,
+    "cutoff": "2019-12-31",
+    "n_train_rows": 45036,
+    "train_first": "2000-01-03",
+    "train_last": "2019-11-20",
+    "max_train_label_end": "2019-12-23",
+    "n_predict_dates": 12,
+    "params": {
+     "feature": "mom_12_1",
+     "sign": 1.0
+    }
+   },
+   {
+    "fold": 2021,
+    "cutoff": "2020-12-31",
+    "n_train_rows": 47313,
+    "train_first": "2000-01-03",
+    "train_last": "2020-11-20",
+    "max_train_label_end": "2020-12-23",
+    "n_predict_dates": 12,
+    "params": {
+     "feature": "mom_12_1",
+     "sign": 1.0
+    }
+   },
+   {
+    "fold": 2022,
+    "cutoff": "2021-12-31",
+    "n_train_rows": 49581,
+    "train_first": "2000-01-03",
+    "train_last": "2021-11-22",
+    "max_train_label_end": "2021-12-23",
+    "n_predict_dates": 12,
+    "params": {
+     "feature": "mom_12_1",
+     "sign": 1.0
+    }
+   },
+   {
+    "fold": 2023,
+    "cutoff": "2022-12-30",
+    "n_train_rows": 51840,
+    "train_first": "2000-01-03",
+    "train_last": "2022-11-21",
+    "max_train_label_end": "2022-12-22",
+    "n_predict_dates": 12,
+    "params": {
+     "feature": "mom_12_1",
+     "sign": 1.0
+    }
+   },
+   {
+    "fold": 2024,
+    "cutoff": "2023-12-29",
+    "n_train_rows": 54090,
+    "train_first": "2000-01-03",
+    "train_last": "2023-11-20",
+    "max_train_label_end": "2023-12-21",
+    "n_predict_dates": 12,
+    "params": {
+     "feature": "mom_12_1",
+     "sign": 1.0
+    }
+   },
+   {
+    "fold": 2025,
+    "cutoff": "2024-12-31",
+    "n_train_rows": 56358,
+    "train_first": "2000-01-03",
+    "train_last": "2024-11-20",
+    "max_train_label_end": "2024-12-23",
+    "n_predict_dates": 12,
+    "params": {
+     "feature": "mom_12_1",
+     "sign": 1.0
+    }
+   },
+   {
+    "fold": 2026,
+    "cutoff": "2025-12-31",
+    "n_train_rows": 58608,
+    "train_first": "2000-01-03",
+    "train_last": "2025-11-20",
+    "max_train_label_end": "2025-12-23",
+    "n_predict_dates": 11,
+    "params": {
+     "feature": "mom_12_1",
+     "sign": 1.0
+    }
+   }
+  ],
+  "low_vol": [
+   {
+    "fold": 2019,
+    "cutoff": "2018-12-31",
+    "n_train_rows": 42768,
+    "train_first": "2000-01-03",
+    "train_last": "2018-11-19",
+    "max_train_label_end": "2018-12-21",
+    "n_predict_dates": 12,
+    "params": {
+     "feature": "vol_63",
+     "sign": -1.0
+    }
+   },
+   {
+    "fold": 2020,
+    "cutoff": "2019-12-31",
+    "n_train_rows": 45036,
+    "train_first": "2000-01-03",
+    "train_last": "2019-11-20",
+    "max_train_label_end": "2019-12-23",
+    "n_predict_dates": 12,
+    "params": {
+     "feature": "vol_63",
+     "sign": -1.0
+    }
+   },
+   {
+    "fold": 2021,
+    "cutoff": "2020-12-31",
+    "n_train_rows": 47313,
+    "train_first": "2000-01-03",
+    "train_last": "2020-11-20",
+    "max_train_label_end": "2020-12-23",
+    "n_predict_dates": 12,
+    "params": {
+     "feature": "vol_63",
+     "sign": -1.0
+    }
+   },
+   {
+    "fold": 2022,
+    "cutoff": "2021-12-31",
+    "n_train_rows": 49581,
+    "train_first": "2000-01-03",
+    "train_last": "2021-11-22",
+    "max_train_label_end": "2021-12-23",
+    "n_predict_dates": 12,
+    "params": {
+     "feature": "vol_63",
+     "sign": -1.0
+    }
+   },
+   {
+    "fold": 2023,
+    "cutoff": "2022-12-30",
+    "n_train_rows": 51840,
+    "train_first": "2000-01-03",
+    "train_last": "2022-11-21",
+    "max_train_label_end": "2022-12-22",
+    "n_predict_dates": 12,
+    "params": {
+     "feature": "vol_63",
+     "sign": -1.0
+    }
+   },
+   {
+    "fold": 2024,
+    "cutoff": "2023-12-29",
+    "n_train_rows": 54090,
+    "train_first": "2000-01-03",
+    "train_last": "2023-11-20",
+    "max_train_label_end": "2023-12-21",
+    "n_predict_dates": 12,
+    "params": {
+     "feature": "vol_63",
+     "sign": -1.0
+    }
+   },
+   {
+    "fold": 2025,
+    "cutoff": "2024-12-31",
+    "n_train_rows": 56358,
+    "train_first": "2000-01-03",
+    "train_last": "2024-11-20",
+    "max_train_label_end": "2024-12-23",
+    "n_predict_dates": 12,
+    "params": {
+     "feature": "vol_63",
+     "sign": -1.0
+    }
+   },
+   {
+    "fold": 2026,
+    "cutoff": "2025-12-31",
+    "n_train_rows": 58608,
+    "train_first": "2000-01-03",
+    "train_last": "2025-11-20",
+    "max_train_label_end": "2025-12-23",
+    "n_predict_dates": 11,
+    "params": {
+     "feature": "vol_63",
+     "sign": -1.0
+    }
+   }
+  ],
+  "ridge": [
+   {
+    "fold": 2019,
+    "cutoff": "2018-12-31",
+    "n_train_rows": 42768,
+    "train_first": "2000-01-03",
+    "train_last": "2018-11-19",
+    "max_train_label_end": "2018-12-21",
+    "n_predict_dates": 12,
+    "params": {
+     "alpha": 1000.0
+    }
+   },
+   {
+    "fold": 2020,
+    "cutoff": "2019-12-31",
+    "n_train_rows": 45036,
+    "train_first": "2000-01-03",
+    "train_last": "2019-11-20",
+    "max_train_label_end": "2019-12-23",
+    "n_predict_dates": 12,
+    "params": {
+     "alpha": 1000.0
+    }
+   },
+   {
+    "fold": 2021,
+    "cutoff": "2020-12-31",
+    "n_train_rows": 47313,
+    "train_first": "2000-01-03",
+    "train_last": "2020-11-20",
+    "max_train_label_end": "2020-12-23",
+    "n_predict_dates": 12,
+    "params": {
+     "alpha": 1000.0
+    }
+   },
+   {
+    "fold": 2022,
+    "cutoff": "2021-12-31",
+    "n_train_rows": 49581,
+    "train_first": "2000-01-03",
+    "train_last": "2021-11-22",
+    "max_train_label_end": "2021-12-23",
+    "n_predict_dates": 12,
+    "params": {
+     "alpha": 1000.0
+    }
+   },
+   {
+    "fold": 2023,
+    "cutoff": "2022-12-30",
+    "n_train_rows": 51840,
+    "train_first": "2000-01-03",
+    "train_last": "2022-11-21",
+    "max_train_label_end": "2022-12-22",
+    "n_predict_dates": 12,
+    "params": {
+     "alpha": 1000.0
+    }
+   },
+   {
+    "fold": 2024,
+    "cutoff": "2023-12-29",
+    "n_train_rows": 54090,
+    "train_first": "2000-01-03",
+    "train_last": "2023-11-20",
+    "max_train_label_end": "2023-12-21",
+    "n_predict_dates": 12,
+    "params": {
+     "alpha": 1000.0
+    }
+   },
+   {
+    "fold": 2025,
+    "cutoff": "2024-12-31",
+    "n_train_rows": 56358,
+    "train_first": "2000-01-03",
+    "train_last": "2024-11-20",
+    "max_train_label_end": "2024-12-23",
+    "n_predict_dates": 12,
+    "params": {
+     "alpha": 1000.0
+    }
+   },
+   {
+    "fold": 2026,
+    "cutoff": "2025-12-31",
+    "n_train_rows": 58608,
+    "train_first": "2000-01-03",
+    "train_last": "2025-11-20",
+    "max_train_label_end": "2025-12-23",
+    "n_predict_dates": 11,
+    "params": {
+     "alpha": 1000.0
+    }
+   }
+  ],
+  "xgboost": [
+   {
+    "fold": 2019,
+    "cutoff": "2018-12-31",
+    "n_train_rows": 42768,
+    "train_first": "2000-01-03",
+    "train_last": "2018-11-19",
+    "max_train_label_end": "2018-12-21",
+    "n_predict_dates": 12,
+    "params": {
+     "max_depth": 4,
+     "n_estimators": 400,
+     "min_child_weight": 200.0,
+     "learning_rate": 0.05,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "seed": 2026,
+     "nthread": 1,
+     "tree_method": "hist",
+     "objective": "reg:squarederror"
+    }
+   },
+   {
+    "fold": 2020,
+    "cutoff": "2019-12-31",
+    "n_train_rows": 45036,
+    "train_first": "2000-01-03",
+    "train_last": "2019-11-20",
+    "max_train_label_end": "2019-12-23",
+    "n_predict_dates": 12,
+    "params": {
+     "max_depth": 4,
+     "n_estimators": 400,
+     "min_child_weight": 200.0,
+     "learning_rate": 0.05,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "seed": 2026,
+     "nthread": 1,
+     "tree_method": "hist",
+     "objective": "reg:squarederror"
+    }
+   },
+   {
+    "fold": 2021,
+    "cutoff": "2020-12-31",
+    "n_train_rows": 47313,
+    "train_first": "2000-01-03",
+    "train_last": "2020-11-20",
+    "max_train_label_end": "2020-12-23",
+    "n_predict_dates": 12,
+    "params": {
+     "max_depth": 4,
+     "n_estimators": 400,
+     "min_child_weight": 200.0,
+     "learning_rate": 0.05,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "seed": 2026,
+     "nthread": 1,
+     "tree_method": "hist",
+     "objective": "reg:squarederror"
+    }
+   },
+   {
+    "fold": 2022,
+    "cutoff": "2021-12-31",
+    "n_train_rows": 49581,
+    "train_first": "2000-01-03",
+    "train_last": "2021-11-22",
+    "max_train_label_end": "2021-12-23",
+    "n_predict_dates": 12,
+    "params": {
+     "max_depth": 4,
+     "n_estimators": 400,
+     "min_child_weight": 200.0,
+     "learning_rate": 0.05,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "seed": 2026,
+     "nthread": 1,
+     "tree_method": "hist",
+     "objective": "reg:squarederror"
+    }
+   },
+   {
+    "fold": 2023,
+    "cutoff": "2022-12-30",
+    "n_train_rows": 51840,
+    "train_first": "2000-01-03",
+    "train_last": "2022-11-21",
+    "max_train_label_end": "2022-12-22",
+    "n_predict_dates": 12,
+    "params": {
+     "max_depth": 4,
+     "n_estimators": 400,
+     "min_child_weight": 200.0,
+     "learning_rate": 0.05,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "seed": 2026,
+     "nthread": 1,
+     "tree_method": "hist",
+     "objective": "reg:squarederror"
+    }
+   },
+   {
+    "fold": 2024,
+    "cutoff": "2023-12-29",
+    "n_train_rows": 54090,
+    "train_first": "2000-01-03",
+    "train_last": "2023-11-20",
+    "max_train_label_end": "2023-12-21",
+    "n_predict_dates": 12,
+    "params": {
+     "max_depth": 4,
+     "n_estimators": 400,
+     "min_child_weight": 200.0,
+     "learning_rate": 0.05,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "seed": 2026,
+     "nthread": 1,
+     "tree_method": "hist",
+     "objective": "reg:squarederror"
+    }
+   },
+   {
+    "fold": 2025,
+    "cutoff": "2024-12-31",
+    "n_train_rows": 56358,
+    "train_first": "2000-01-03",
+    "train_last": "2024-11-20",
+    "max_train_label_end": "2024-12-23",
+    "n_predict_dates": 12,
+    "params": {
+     "max_depth": 4,
+     "n_estimators": 400,
+     "min_child_weight": 200.0,
+     "learning_rate": 0.05,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "seed": 2026,
+     "nthread": 1,
+     "tree_method": "hist",
+     "objective": "reg:squarederror"
+    }
+   },
+   {
+    "fold": 2026,
+    "cutoff": "2025-12-31",
+    "n_train_rows": 58608,
+    "train_first": "2000-01-03",
+    "train_last": "2025-11-20",
+    "max_train_label_end": "2025-12-23",
+    "n_predict_dates": 11,
+    "params": {
+     "max_depth": 4,
+     "n_estimators": 400,
+     "min_child_weight": 200.0,
+     "learning_rate": 0.05,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "seed": 2026,
+     "nthread": 1,
+     "tree_method": "hist",
+     "objective": "reg:squarederror"
+    }
+   }
+  ]
+ },
+ "signallab": "0.1.0",
+ "python": "3.11.3",
+ "platform": "Windows-10-10.0.26300-SP0",
+ "numpy": "2.4.6",
+ "pandas": "3.1.2",
+ "sklearn": "1.9.1",
+ "xgboost": "3.2.0",
+ "research_config_sha256": "dd9a4cf3344600f047cd0583000d6b3d944b1694c968215902b97cc84f87ba02",
+ "git": {
+  "commit": "aaedb7a9b439639d7b573042464ad87b9f62ebb9",
+  "dirty": true
+ },
+ "created_utc": "2026-12-21T13:19:51Z"
+}

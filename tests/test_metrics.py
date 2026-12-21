@@ -85,6 +85,7 @@ def test_performance_costs_and_turnover():
     p = performance(d)
     assert p["ann_return_gross"] == pytest.approx(0.0) and p["ann_return_net"] == pytest.approx(-0.001)
     assert p["cost_drag_ann"] == pytest.approx(0.001) and p["turnover_per_year"] == pytest.approx(2.0)
+    assert p["one_way_turnover_per_year"] == pytest.approx(1.0)
 
 
 def test_active_metrics_against_benchmark(rng):

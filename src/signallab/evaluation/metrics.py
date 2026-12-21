@@ -112,7 +112,10 @@ def performance(daily: pd.DataFrame, bench: pd.Series | None = None, sessions_pe
         "ann_vol": sd * np.sqrt(sessions_per_year),
         "sharpe_rf0": float(r.mean() / sd * np.sqrt(sessions_per_year)) if sd > 0 else float("nan"),
         "max_drawdown": max_drawdown(daily["equity"]),
+        # traded notional (buys + sells) per year, as a multiple of equity; costs are charged on this amount
         "turnover_per_year": float(daily["turnover"].sum() / years),
+        # conventional one-way turnover = half the traded notional (protocol section 11)
+        "one_way_turnover_per_year": float(daily["turnover"].sum() / years / 2),
         "n_rebalances": int(daily["rebalance"].sum()),
         "total_cost": float(daily["cost"].sum()),
     }

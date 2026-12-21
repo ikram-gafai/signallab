@@ -1,0 +1,59 @@
+{
+ "spec": {
+  "variant": "xgb_seed_2028",
+  "experiment": "xgb_seed_2028",
+  "freq": "monthly",
+  "cost_bps": 5.0,
+  "kind": "top_k",
+  "k": 3,
+  "price": "tr_open",
+  "quarterly_subset": false
+ },
+ "first_signal": "2018-12-31",
+ "last_signal": "2026-10-30",
+ "n_signals": 95,
+ "end": "2026-12-01",
+ "strategies": {
+  "equal_weight": {
+   "start": "2019-01-02",
+   "end": "2026-12-01",
+   "sessions": 1989,
+   "years": 7.892857142857143,
+   "total_return_net": 2.035735403724462,
+   "total_return_gross": 2.0413356815477215,
+   "ann_return_net": 0.15106887459994622,
+   "ann_return_gross": 0.1513376955740422,
+   "ann_vol": 0.17321513248030804,
+   "sharpe_rf0": 0.8999767459056848,
+   "max_drawdown": -0.34475160202313027,
+   "turnover_per_year": 0.46699152015861456,
+   "one_way_turnover_per_year": 0.23349576007930728,
+   "n_rebalances": 95,
+   "total_cost": 0.0018429486777688181,
+   "cost_drag_ann": 0.0002688209740959735
+  },
+  "xgboost": {
+   "start": "2019-01-02",
+   "end": "2026-12-01",
+   "sessions": 1989,
+   "years": 7.892857142857143,
+   "total_return_net": 1.8941366618790063,
+   "total_return_gross": 2.05654702847454,
+   "ann_return_net": 0.14412374734716282,
+   "ann_return_gross": 0.15206568529758768,
+   "ann_vol": 0.2067891039414501,
+   "sharpe_rf0": 0.7561004821032362,
+   "max_drawdown": -0.4229066537950208,
+   "turnover_per_year": 13.830387582352687,
+   "one_way_turnover_per_year": 6.9151937911763435,
+   "n_rebalances": 95,
+   "total_cost": 0.05458063670892757,
+   "cost_drag_ann": 0.00794193795042486,
+   "bench_ann_return": 0.15106887459994622,
+   "active_ann_return_geometric": -0.006945127252783401,
+   "active_mean_ann": 0.00046374991257692576,
+   "tracking_error": 0.08008655343860345,
+   "information_ratio": 0.0057906089432659775
+  }
+ }
+}
