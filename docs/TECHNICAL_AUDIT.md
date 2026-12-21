@@ -45,7 +45,7 @@ A self-audit of what this repository does and does not establish, written after 
 |---|---|---|
 | Walk-forward training with annual refits | Complete | `models/walkforward.py`. Fold metadata (rows, dates, parameters) is saved per model. |
 | Determinism | Complete on this machine | XGBoost uses `hist` with one thread and a fixed seed. A clean full re-run reproduced the selection file, every prediction CSV, every backtest file and every evaluation file byte for byte. |
-| Cross-platform determinism | **Unverified** | Floats are rounded to 10 significant digits in JSON (`%.12g` in CSV) to absorb last-bit differences. No run on Linux or macOS has been compared. The CI workflow runs `verify-results`, which compares regenerated evaluation outputs from committed predictions, but CI has not yet been run (see §6). |
+| Cross-platform determinism | Partly verified | Floats are rounded to 10 significant digits in JSON (`%.12g` in CSV) to absorb last-bit differences. On Ubuntu (GitHub Actions, first run on 21 December 2026), `verify-results` regenerated the evaluation and summary tables from the committed predictions byte-identically to the Windows outputs. Model training and backtests have not been re-run on Linux or macOS, because CI has no data. |
 | Metrics (IC, accuracy, MAE/RMSE, Sharpe, drawdown, turnover) | Complete | `evaluation/metrics.py`, unit-tested against hand calculations. |
 | Block bootstrap | Complete | Circular block, 6 months, 10,000 replicates, seed 2026. Tests check block wrap-around, seed reproducibility, that intervals contain the estimate and shrink with n, and that the paired difference of identical series is zero. |
 | Statistical power | Prototype (a limit of the design) | The minimum detectable IC difference is about 0.14, far above typical real edges. The "no improvement" verdict therefore excludes a large edge only. |
@@ -68,8 +68,8 @@ A self-audit of what this repository does and does not establish, written after 
 | Lint, format and type checks | Complete locally | `ruff check`, `ruff format --check` and `mypy src/signallab` pass. |
 | Test suite | Complete locally | 116 tests collected; all pass. Tests marked `data` need the downloaded panel and are skipped without it, as in CI. |
 | `verify-results` (including `--refit`) | Complete locally | Returns VERIFIED. `--refit` re-trains the primary experiment and matches the committed predictions. |
-| GitHub Actions CI | **Unverified** | `.github/workflows/ci.yml` exists but has never run, because the repository has not been pushed. The lockfile was frozen on Windows; Linux wheels for the same pins should exist, but that has not been tested. |
-| Clean-environment install from the lockfile | **Unverified** beyond this machine | Installed into a fresh virtual environment here. Not tested elsewhere. |
+| GitHub Actions CI | Complete | The first run on Ubuntu with Python 3.11 passed: Ruff, format check, mypy, 113 tests passed and 3 skipped (the `data` tests need the panel), and `verify-results` VERIFIED with the backtest recomputation skipped for lack of data. The Windows-frozen lockfile installed cleanly on Linux. |
+| Clean-environment install from the lockfile | Complete | Fresh virtual environment on Windows, and a clean Ubuntu runner in CI. |
 
 ## 7. Unresolved limitations
 
@@ -79,5 +79,5 @@ A self-audit of what this repository does and does not establish, written after 
 4. **Simplified execution.** Flat costs at the open; no impact, capacity, borrowing or tax.
 5. **Exploratory finding not tested.** Ridge at the 63-session horizon (IC +0.161 over 31 quarters) came out of exploratory checks. It needs its own pre-registered test on data not used here before it means anything.
 6. **Feature importance is in-sample.** Gain shares describe what the trees used during training, not what predicts out of sample.
-7. **Cross-platform byte reproducibility and CI.** Both are untested until the repository is pushed and CI runs.
+7. **Cross-platform training reproducibility.** CI on Ubuntu reproduces the evaluation from committed predictions. Re-training on another OS has not been compared.
 8. **No live or paper trading.** All figures are simulated backtests.

@@ -203,7 +203,7 @@ signallab --data-dir demo/data --results-dir demo/results --reports-dir demo/rep
 
 ## 6. Testing
 
-`pytest -q` runs 116 tests in about 50 s on a laptop CPU. CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs Ruff (lint and format), mypy, the tests and `verify-results` on Python 3.11. Until the repository is pushed, that workflow has not run: everything in this section was run locally on Windows. The tests cover:
+`pytest -q` runs 116 tests in about 50 s on a laptop CPU. CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs Ruff (lint and format), mypy, the tests and `verify-results` on Python 3.11. The first CI run on Ubuntu passed: 113 tests passed and 3 skipped, because they need the downloaded panel. `verify-results` regenerated the evaluation byte-identically to the Windows outputs. Locally on Windows, with the panel, all 116 pass. The tests cover:
 
 - **Leakage:**
   - future price and volume perturbations leave all earlier features, labels and earlier-fold predictions bit-identical;
